@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Matplotlib et visualisation
 
+[Syllabus](syllabus_seance_07.html)
 [Quiz](quiz_seance_07.html)
 [Exercices](exercices_seance_07.html)
 

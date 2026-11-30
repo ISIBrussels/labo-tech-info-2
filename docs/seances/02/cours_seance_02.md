@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Exceptions, `try` / `except`
 
+[Syllabus](syllabus_seance_02.html)
 [Quiz](quiz_seance_02.html)
 [Exercices](exercices_seance_02.html)
 

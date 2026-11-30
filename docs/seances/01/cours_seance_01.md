@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Modules *built-in* et modules personnels
 
+[Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)
 [Exercices](exercices_seance_01.html)
 
@@ -236,4 +237,4 @@ Ensuite :
 - Modules perso : plusieurs `.py` dans le même projet
 - Suite : exceptions (séance 2)
 
-[Quiz](quiz_seance_01.html) [Exercices](exercices_seance_01.html)
+[Syllabus](syllabus_seance_01.html) [Quiz](quiz_seance_01.html) [Exercices](exercices_seance_01.html)
