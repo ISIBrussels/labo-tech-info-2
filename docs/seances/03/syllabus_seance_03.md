@@ -2,7 +2,7 @@
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
-  <a href="cours_seance_03.html">Slides du cours</a>
+  <a href="cours_seance_03.html">Slides</a>
   <a href="quiz_seance_03.html">Quiz</a>
   <a href="exercices_seance_03.html">Exercices</a>
 </nav>
@@ -204,7 +204,7 @@ Aujourd'hui : scripts utiles **et** robustes.
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
-  <a href="cours_seance_03.html">Slides du cours</a>
+  <a href="cours_seance_03.html">Slides</a>
   <a href="quiz_seance_03.html">Quiz</a>
   <a href="exercices_seance_03.html">Exercices</a>
 </nav>

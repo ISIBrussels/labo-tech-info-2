@@ -2,7 +2,7 @@
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
-  <a href="cours_seance_05.html">Slides du cours</a>
+  <a href="cours_seance_05.html">Slides</a>
   <a href="quiz_seance_05.html">Quiz</a>
   <a href="exercices_seance_05.html">Exercices</a>
 </nav>
@@ -15,7 +15,7 @@ Le syllabus détaillé de cette séance sera ajouté ultérieurement. En attenda
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
-  <a href="cours_seance_05.html">Slides du cours</a>
+  <a href="cours_seance_05.html">Slides</a>
   <a href="quiz_seance_05.html">Quiz</a>
   <a href="exercices_seance_05.html">Exercices</a>
 </nav>

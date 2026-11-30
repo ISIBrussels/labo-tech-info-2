@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Fichiers (txt, JSON, csv), `input`
 
+[Syllabus](syllabus_seance_03.html)
 [Quiz](quiz_seance_03.html)
 [Exercices](exercices_seance_03.html)
 
@@ -243,4 +244,4 @@ Aujourd'hui : scripts utiles **et** robustes.
 - `try` / `except` (S2) pour ne pas planter
 - Suite : Numpy : tableaux ndarray (séance 4)
 
-[Quiz](quiz_seance_03.html) [Exercices](exercices_seance_03.html)
+[Syllabus](syllabus_seance_03.html) [Quiz](quiz_seance_03.html) [Exercices](exercices_seance_03.html)

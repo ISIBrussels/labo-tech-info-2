@@ -2,7 +2,7 @@
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
-  <a href="cours_seance_01.html">Slides du cours</a>
+  <a href="cours_seance_01.html">Slides</a>
   <a href="quiz_seance_01.html">Quiz</a>
   <a href="exercices_seance_01.html">Exercices</a>
 </nav>
@@ -198,7 +198,7 @@ Ensuite :
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
-  <a href="cours_seance_01.html">Slides du cours</a>
+  <a href="cours_seance_01.html">Slides</a>
   <a href="quiz_seance_01.html">Quiz</a>
   <a href="exercices_seance_01.html">Exercices</a>
 </nav>

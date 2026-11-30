@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Pandas : series et dataframe (bases)
 
+[Syllabus](syllabus_seance_05.html)
 [Quiz](quiz_seance_05.html)
 [Exercices](exercices_seance_05.html)
 
