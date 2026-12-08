@@ -33,10 +33,10 @@ Sept séances, dans cet ordre :
 
 1. Modularité (*SRP*, *DRY*, *SoC*)
 2. Modules (*built-in* et personnels) (aujourd'hui)
-3. Exceptions (`try` / `except`)
-4. Fichiers (txt, JSON, csv), `input`
-5. Numpy
-6. À définir
+3. Modules `datetime` et `re`
+4. Exceptions (`try` / `except`)
+5. Fichiers (txt, JSON, csv), `input`
+6. Numpy
 7. Matplotlib et visualisation
 
 On formalise l'`import` après la modularité. Le reste viendra ensuite.
@@ -105,7 +105,7 @@ La bibliothèque standard fournit déjà beaucoup d'outils. Exemples utiles en l
 
 - `math` : fonctions mathématiques
 - `random` : tirages aléatoires
-- `json` : structures en mémoire (fichier `.json` : séance 4)
+- `json` : structures en mémoire (fichier `.json` : séance 5)
 - `pathlib` : chemins de fichiers
 
 Ce ne sont pas des « extras » à installer : ils viennent avec Python.
@@ -224,9 +224,10 @@ Aujourd'hui : `import` stdlib + modules perso dans PyCharm.
 
 Ensuite :
 
-- **S3** : exceptions (`try` / `except`), y compris `ImportError`
-- **S4** : fichiers txt / JSON / csv + `input` (réinvestissement de `json`, `pathlib`)
-- **S5+** : numpy, puis matplotlib (autres `import`, paquets tiers)
+- **S3** : modules `datetime` et `re`
+- **S4** : exceptions (`try` / `except`), y compris `ImportError`
+- **S5** : fichiers txt / JSON / csv + `input` (réinvestissement de `json`, `pathlib`)
+- **S6–S7** : numpy, puis matplotlib
 
 
 ---
@@ -237,6 +238,6 @@ Ensuite :
 - Un module se charge avec `import` / `from … import …` / `as`
 - Stdlib : `math`, `random`, `json`, `pathlib`, …
 - Modules perso : plusieurs `.py` dans le même projet
-- Suite : exceptions (séance 3)
+- Suite : modules `datetime` et `re` (séance 3)
 
 [Syllabus](syllabus_seance_02.html) [Quiz](quiz_seance_02.html) [Exercices](exercices_seance_02.html)

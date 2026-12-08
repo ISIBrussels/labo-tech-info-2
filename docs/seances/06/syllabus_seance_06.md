@@ -1,4 +1,4 @@
-# Séance 6 — À définir
+# Séance 6 — Numpy
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
