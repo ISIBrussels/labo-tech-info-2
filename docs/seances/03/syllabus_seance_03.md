@@ -1,4 +1,4 @@
-# Séance 3 — Exceptions
+# Séance 3 — Exceptions (`try` / `except`)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

@@ -21,7 +21,7 @@ Sept séances, dans cet ordre :
 
 1. Découper son code (fonctions)
 2. Modules (*built-in* et personnels) (aujourd'hui)
-3. Exceptions
+3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input`
 5. Numpy : tableaux ndarray
 6. Matplotlib

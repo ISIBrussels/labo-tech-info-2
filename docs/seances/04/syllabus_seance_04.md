@@ -18,7 +18,7 @@
 
 1. Découper son code (fonctions)
 2. Modules (*built-in* et personnels)
-3. Exceptions
+3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input` (aujourd'hui)
 5. Numpy : tableaux ndarray
 6. Matplotlib
