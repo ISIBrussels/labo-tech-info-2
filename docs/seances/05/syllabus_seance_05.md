@@ -1,4 +1,4 @@
-# Séance 5 — Numpy
+# Séance 5 — Pandas : series et dataframe (bases)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
