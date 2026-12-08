@@ -9,7 +9,7 @@ Dépôt du **Laboratoire de Techniques Informatiques 2** du bachelier de 2e ann�
 
 ## Séances
 
-- **Séance 1 — Modularité (SRP, DRY, SoC)** : [Slides](docs/seances/01/cours_seance_01.md) · [Syllabus](docs/seances/01/syllabus_seance_01.md) · [Quiz](docs/seances/01/quiz_seance_01.html) · [Exercices](docs/seances/01/exercices_seance_01.md)
+- **Séance 1 — Modularité (*SRP*, *DRY*, *SoC*)** : [Slides](docs/seances/01/cours_seance_01.md) · [Syllabus](docs/seances/01/syllabus_seance_01.md) · [Quiz](docs/seances/01/quiz_seance_01.html) · [Exercices](docs/seances/01/exercices_seance_01.md)
 - **Séance 2 — Modules built-in et personnels** : [Slides](docs/seances/02/cours_seance_02.md) · [Syllabus](docs/seances/02/syllabus_seance_02.md) · [Quiz](docs/seances/02/quiz_seance_02.html) · [Exercices](docs/seances/02/exercices_seance_02.md)
 - **Séance 3 — Exceptions (`try` / `except`)** : [Slides](docs/seances/03/cours_seance_03.md) · [Syllabus](docs/seances/03/syllabus_seance_03.md) · [Quiz](docs/seances/03/quiz_seance_03.html) · [Exercices](docs/seances/03/exercices_seance_03.md)
 - **Séance 4 — Fichiers (txt, JSON, csv), `input`** : [Slides](docs/seances/04/cours_seance_04.md) · [Syllabus](docs/seances/04/syllabus_seance_04.md) · [Quiz](docs/seances/04/quiz_seance_04.html) · [Exercices](docs/seances/04/exercices_seance_04.md)

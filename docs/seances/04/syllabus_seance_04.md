@@ -16,7 +16,7 @@
 
 ## Fil du laboratoire
 
-1. Modularité (SRP, DRY, SoC)
+1. Modularité (*SRP*, *DRY*, *SoC*)
 2. Modules (*built-in* et personnels)
 3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input` (aujourd'hui)

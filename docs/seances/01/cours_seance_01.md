@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 1
 
-Modularité (SRP, DRY, SoC)
+Modularité (*SRP*, *DRY*, *SoC*)
 
 [Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)
