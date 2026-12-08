@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: isib
-title: "Séance 7 — Matplotlib"
+title: "Séance 7 — Matplotlib et visualisation"
 paginate: true
 header: "Labo Tech Info 2 — Séance 7 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
