@@ -23,7 +23,7 @@ Sept séances, dans cet ordre :
 2. Modules (*built-in* et personnels) (aujourd'hui)
 3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input`
-5. Numpy : tableaux ndarray
+5. Numpy
 6. Matplotlib
 7. Mini-projet
 

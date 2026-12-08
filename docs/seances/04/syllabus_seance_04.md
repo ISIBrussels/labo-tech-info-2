@@ -20,7 +20,7 @@
 2. Modules (*built-in* et personnels)
 3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input` (aujourd'hui)
-5. Numpy : tableaux ndarray
+5. Numpy
 6. Matplotlib
 7. Mini-projet
 
@@ -201,7 +201,7 @@ Aujourd'hui : scripts utiles **et** robustes.
 - txt / JSON / csv avec `with open(...)`
 - `json` / `csv` / `pathlib` : modules S2 en situation I/O
 - `try` / `except` (S3) pour ne pas planter
-- Suite : Numpy : tableaux ndarray (séance 5)
+- Suite : Numpy (séance 5)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

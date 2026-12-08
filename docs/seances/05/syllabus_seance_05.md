@@ -1,4 +1,4 @@
-# Séance 5 — Numpy : tableaux ndarray
+# Séance 5 — Numpy
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
