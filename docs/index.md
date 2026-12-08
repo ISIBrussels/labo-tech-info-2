@@ -27,7 +27,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
   <tbody>
     <tr>
       <td>1</td>
-      <td>Modules <em>built-in</em> et modules personnels</td>
+      <td>Découper son code (fonctions)</td>
       <td><a href="seances/01/cours_seance_01.md">Slides</a></td>
       <td><a href="seances/01/syllabus_seance_01.md">Syllabus</a></td>
       <td><a href="seances/01/quiz_seance_01.html">Quiz</a></td>
@@ -35,7 +35,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>2</td>
-      <td>Exceptions, <code>try</code> / <code>except</code></td>
+      <td>Modules <em>built-in</em> et modules personnels</td>
       <td><a href="seances/02/cours_seance_02.md">Slides</a></td>
       <td><a href="seances/02/syllabus_seance_02.md">Syllabus</a></td>
       <td><a href="seances/02/quiz_seance_02.html">Quiz</a></td>
@@ -43,7 +43,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>3</td>
-      <td>Fichiers (txt, JSON, csv), <code>input</code></td>
+      <td>Exceptions</td>
       <td><a href="seances/03/cours_seance_03.md">Slides</a></td>
       <td><a href="seances/03/syllabus_seance_03.md">Syllabus</a></td>
       <td><a href="seances/03/quiz_seance_03.html">Quiz</a></td>
@@ -51,7 +51,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>4</td>
-      <td>Numpy : tableaux ndarray</td>
+      <td>Fichiers (txt, JSON, csv), <code>input</code></td>
       <td><a href="seances/04/cours_seance_04.md">Slides</a></td>
       <td><a href="seances/04/syllabus_seance_04.md">Syllabus</a></td>
       <td><a href="seances/04/quiz_seance_04.html">Quiz</a></td>
@@ -59,7 +59,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>5</td>
-      <td>Pandas : series et dataframe (bases)</td>
+      <td>Numpy : tableaux ndarray</td>
       <td><a href="seances/05/cours_seance_05.md">Slides</a></td>
       <td><a href="seances/05/syllabus_seance_05.md">Syllabus</a></td>
       <td><a href="seances/05/quiz_seance_05.html">Quiz</a></td>
@@ -67,7 +67,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>6</td>
-      <td>Pandas : series et dataframe (suite)</td>
+      <td>Matplotlib</td>
       <td><a href="seances/06/cours_seance_06.md">Slides</a></td>
       <td><a href="seances/06/syllabus_seance_06.md">Syllabus</a></td>
       <td><a href="seances/06/quiz_seance_06.html">Quiz</a></td>
@@ -75,7 +75,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>7</td>
-      <td>Matplotlib et visualisation</td>
+      <td>Mini-projet</td>
       <td><a href="seances/07/cours_seance_07.md">Slides</a></td>
       <td><a href="seances/07/syllabus_seance_07.md">Syllabus</a></td>
       <td><a href="seances/07/quiz_seance_07.html">Quiz</a></td>

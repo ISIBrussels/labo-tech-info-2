@@ -1,4 +1,4 @@
-# Séance 6 — Pandas : series et dataframe (suite)
+# Séance 6 — Matplotlib
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
