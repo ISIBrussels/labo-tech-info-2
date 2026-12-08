@@ -28,13 +28,12 @@ Fichiers (txt, JSON, csv), `input`
 
 ## Fil du laboratoire
 
-1. Découper son code (fonctions)
+1. Structuration du code
 2. Modules (*built-in* et personnels)
 3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input` (aujourd'hui)
 5. Numpy
 6. Matplotlib
-7. Mini-projet
 
 
 ---

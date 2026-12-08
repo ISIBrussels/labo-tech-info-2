@@ -1,4 +1,4 @@
-# Séance 1 — Découper son code (fonctions)
+# Séance 1 — Structuration du code
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

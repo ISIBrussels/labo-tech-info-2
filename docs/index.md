@@ -9,7 +9,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
 
 <!-- sépare les deux listes (sinon Markdown les fusionne) -->
 
-- **Format** : 7 séances de 3 heures
+- **Format** : 6 séances de 3 heures
 - **Évaluation** : examen écrit de 2 heures, sur PC de laboratoire, à cahier fermé
 
 ## Tableau des séances
@@ -27,7 +27,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
   <tbody>
     <tr>
       <td>1</td>
-      <td>Découper son code (fonctions)</td>
+      <td>Structuration du code</td>
       <td><a href="seances/01/cours_seance_01.md">Slides</a></td>
       <td><a href="seances/01/syllabus_seance_01.md">Syllabus</a></td>
       <td><a href="seances/01/quiz_seance_01.html">Quiz</a></td>
@@ -72,14 +72,6 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
       <td><a href="seances/06/syllabus_seance_06.md">Syllabus</a></td>
       <td><a href="seances/06/quiz_seance_06.html">Quiz</a></td>
       <td><a href="seances/06/exercices_seance_06.md">Exercices</a></td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>Mini-projet</td>
-      <td><a href="seances/07/cours_seance_07.md">Slides</a></td>
-      <td><a href="seances/07/syllabus_seance_07.md">Syllabus</a></td>
-      <td><a href="seances/07/quiz_seance_07.html">Quiz</a></td>
-      <td><a href="seances/07/exercices_seance_07.md">Exercices</a></td>
     </tr>
   </tbody>
 </table>

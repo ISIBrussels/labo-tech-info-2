@@ -17,17 +17,16 @@
 
 ## Fil du laboratoire
 
-Sept séances, dans cet ordre :
+Six séances, dans cet ordre :
 
-1. Découper son code (fonctions)
+1. Structuration du code
 2. Modules (*built-in* et personnels) (aujourd'hui)
 3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input`
 5. Numpy
 6. Matplotlib
-7. Mini-projet
 
-On formalise l'`import` après le découpage du code. Le reste viendra ensuite.
+On formalise l'`import` après la structuration du code. Le reste viendra ensuite.
 
 ## Pourquoi quitter Thonny ?
 
@@ -186,7 +185,7 @@ Ensuite :
 
 - **S3** : exceptions (`try` / `except`), y compris `ImportError`
 - **S4** : fichiers txt / JSON / csv + `input` (réinvestissement de `json`, `pathlib`)
-- **S5+** : numpy, matplotlib, puis mini-projet (autres `import`, paquets tiers)
+- **S5–S6** : numpy, puis matplotlib (autres `import`, paquets tiers)
 
 
 ## Conclusion de la séance

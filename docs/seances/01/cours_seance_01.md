@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: isib
-title: "Séance 1 — Découper son code (fonctions)"
+title: "Séance 1 — Structuration du code"
 paginate: true
 header: "Labo Tech Info 2 — Séance 1 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 1
 
-Découper son code (fonctions)
+Structuration du code
 
 [Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)
