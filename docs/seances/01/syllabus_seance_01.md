@@ -1,4 +1,4 @@
-# Séance 1 — Modularité (SRP, DRY, Separation of Concerns)
+# Séance 1 — Modularité (SRP, DRY, SoC)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

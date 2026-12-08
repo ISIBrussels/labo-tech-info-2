@@ -19,7 +19,7 @@
 
 Sept séances, dans cet ordre :
 
-1. Modularité (SRP, DRY, Separation of Concerns)
+1. Modularité (SRP, DRY, SoC)
 2. Modules (*built-in* et personnels) (aujourd'hui)
 3. Exceptions (`try` / `except`)
 4. Fichiers (txt, JSON, csv), `input`

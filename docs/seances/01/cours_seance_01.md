@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: isib
-title: "Séance 1 — Modularité (SRP, DRY, Separation of Concerns)"
+title: "Séance 1 — Modularité (SRP, DRY, SoC)"
 paginate: true
 header: "Labo Tech Info 2 — Séance 1 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 1
 
-Modularité (SRP, DRY, Separation of Concerns)
+Modularité (SRP, DRY, SoC)
 
 [Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)
