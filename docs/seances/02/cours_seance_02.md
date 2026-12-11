@@ -37,7 +37,7 @@ Sept séances, dans cet ordre :
 4. Exceptions (`try` / `except`)
 5. Fichiers (txt, JSON, csv), `input`
 6. Numpy
-7. Matplotlib et visualisation
+7. Matplotlib
 
 On formalise l'`import` après la modularité. Le reste viendra ensuite.
 

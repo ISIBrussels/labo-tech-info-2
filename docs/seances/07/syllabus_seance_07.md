@@ -1,4 +1,4 @@
-# Séance 7 — Matplotlib et visualisation
+# Séance 7 — Matplotlib
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

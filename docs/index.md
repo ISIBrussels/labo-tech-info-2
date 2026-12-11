@@ -75,7 +75,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>7</td>
-      <td>Matplotlib et visualisation</td>
+      <td>Matplotlib</td>
       <td><a href="seances/07/cours_seance_07.md">Slides</a></td>
       <td><a href="seances/07/syllabus_seance_07.md">Syllabus</a></td>
       <td><a href="seances/07/quiz_seance_07.html">Quiz</a></td>
