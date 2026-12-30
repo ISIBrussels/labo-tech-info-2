@@ -1,4 +1,4 @@
-# Séance 3 — Modules `datetime` et `re`
+# Séance 3 — Exceptions (`try` / `except`)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

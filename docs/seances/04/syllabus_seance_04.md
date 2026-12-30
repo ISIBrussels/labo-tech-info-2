@@ -1,4 +1,4 @@
-# Séance 4 — Exceptions (`try` / `except`)
+# Séance 4 — Fichiers JSON
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

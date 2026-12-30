@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: isib
-title: "Séance 4 — Exceptions (try / except)"
+title: "Séance 4 — Fichiers JSON"
 paginate: true
 header: "Labo Tech Info 2 — Séance 4 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 4
 
-Exceptions (`try` / `except`)
+Fichiers JSON
 
 [Syllabus](syllabus_seance_04.html)
 [Quiz](quiz_seance_04.html)
